@@ -16,6 +16,7 @@ Build Confirmed to work
 
 ## Change Log
 26.06.2026 - Text on PCB 256K corrected to 32K and new fabrication files generated
+25.12.2026 - Silkscreen revision text Rev 1.0 corrected to Rev 1.1, fabrication files and assembly plan (iBOM) regenerated
 
 ## Credits
 *Initial Design by Monotec (Thanks to them by there work on there Website)
