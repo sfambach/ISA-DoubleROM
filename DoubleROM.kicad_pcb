@@ -11675,7 +11675,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "Rev 1.0"
+	(gr_text "Rev 1.1"
 		(at 193.548 157.353 0)
 		(layer "F.SilkS")
 		(uuid "79f7c866-1be1-497a-bd33-1b42afaef4a3")
